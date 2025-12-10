@@ -1,0 +1,14 @@
+Parameter,Value
+Sea Surface Temperature,29.9 °C
+Outflow Temperature,-73.1 °C
+Surface Relative Humidity,85%
+Outflow Relative Humidity,20%
+Heat Engine Efficiency,17.0%
+Surface h_s,360.8 kJ/kg
+Outflow h_o,318.7 kJ/kg
+Energy Difference (h_s - h_o),42.04 kJ/kg
+Maximum Wind Speed,75.6 m/s (272.2 km/h)
+Category,Category 5
+Radius of Maximum Winds,10.5 km
+Central Pressure,980.4 hPa
+C_k/C_d Ratio,0.80
